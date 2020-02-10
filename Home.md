@@ -1,1 +1,2 @@
-Welcome to the redbird wiki!
+The Redbird wiki isn't actually in use, and you won't find any documentation here, so here's a ninja 🐱‍👤.
+If you're looking for examples on how to use Redbird, you can find examples in [README.md](https://github.com/OptimalBits/redbird/blob/master/README.md)
